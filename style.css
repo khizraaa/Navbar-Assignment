@@ -1,0 +1,73 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+}
+
+    
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 100px;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+    text-decoration: none;
+    color: white;
+    margin-right: 60px;
+}
+li{
+    display: flex;
+}
+button{
+    background-color: rgb(88, 203, 207);
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    gap: 80px;
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu{
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    padding-left: 100px;
+}
+.active{
+    background-color: rgb(113, 237, 241);
+    left: -50px;
+    cursor: pointer;
+
+}
+.brand{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+
